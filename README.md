@@ -26,5 +26,5 @@ It extracts text from PDFs and provides skill gap analysis, suggestions, and a s
 ## Run Locally
 1. Clone repo  
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai_resume_analyzer.git
+git clone https://github.com/Gayathri017/AI_Resume_Analyzer
 cd ai_resume_analyzer
